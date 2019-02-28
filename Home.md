@@ -1,7 +1,7 @@
 # AlexaRaetsel
 
 **Gruppenmitglieder:**
-Miguel Schrader (3052554), Oleg Schinkin (3031465), Jaqueline Kruse (), Hannah Rossow (3050147), Lina Peters (), Annika Steinkamp ()  
+Miguel Schrader (3052554), Oleg Schinkin (3031465), Jaqueline Kruse (3032113), Hannah Rossow (3050147), Lina Peters (), Annika Steinkamp ()  
 __________________________________________________________________________________________________________________________  
 
 ## Brainstorming
