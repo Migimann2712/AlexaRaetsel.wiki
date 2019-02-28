@@ -105,7 +105,7 @@ Additionally a SSL-tunnel (ngrok) is needed to run the application.
 
 ## Database
 To use our database, you have to download sqlite (https://bitbucket.org/xerial/sqlite-jdbc/downloads/sqlite-jdbc-3.18.0.jar). The jar file that you dowloaded (sqlite-jdbc-3.18.0.jar) goes into the lib folder from the tomcat folder.   
-Furthermore, the jar has to add to the libraries in eclipse too (Project -> Properties -> Java Build Path -> libraries -> add external jar and add the sqlite jar file.   
+Furthermore, the jar has to add to the libraries in eclipse too (Project -> Properties -> Java Build Path -> libraries -> add external jar and add the sqlite jar file).   
 Then you have to modify the address on line 324, where you find the database (e.g. "jdbc:sqlite:C:/Users/migim/git/AlexaRaetsel/de.unidue.ltl.alexa/raetsel_final.db"). 
 
 ## Main Mechanisms
