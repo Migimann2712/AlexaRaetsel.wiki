@@ -10,7 +10,7 @@ The goal of our project was to develop and implement a fun, interactive and intu
 After consideration we decided that we wanted to step away from the rather conventional idea of a quiz but keep the fun and voice-interaction focused approach from the game.  
 Eventually we decided on what would become "Rätselmaster", an intergenerational riddle-game. With the invocation name “rätselmaster” we wanted to develop a game with two modes – an adult riddle category and a kids category with appropriate and interesting riddles for the respective age-group.  
 
-## Raetselmaster Overview
+## Rätselmaster Overview
 "Rätselmaster" chooses the riddles randomly, the user is able to skip and repeat riddles. Alexa offers a short explanation of the game, which can also be skipped if the user already knows how the application works.   
 The User is also able to request two tips per riddle, one rather general and one a bit more specific to be helpful. All tips were written by us to match the specific riddles we collected from various sources, which can be found at the end of this documentation.   
 Alexa herself also proposes to give a tip after waiting for a response from the user to further support them. The user is able to request the correct solution to the riddle, if he is not able to solve it. Furthermore, he can end the game at any time.  
