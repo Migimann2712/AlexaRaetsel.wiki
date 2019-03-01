@@ -1,6 +1,6 @@
 # AlexaRaetsel
 
-**Gruppenmitglieder:**
+**Group members:**
 Miguel Schrader (3052554), Oleg Schinkin (3031465), Jaqueline Kruse (3032113), Hannah Rossow (3050147), Lina Peters (3051896), Annika Steinkamp (3052347)  
 __________________________________________________________________________________________________________________________  
 
@@ -130,7 +130,7 @@ Things to consider in the future would be to implement more riddles and categori
 
 
 ## Sources / Links
-QUELLEN DER RÄTSEL   
+**SOURCES OF THE RIDDLES**   
 
 https://www.raetselstunde.de/text-raetsel/knobelaufgaben/knobeleien-001.html   
 
@@ -145,6 +145,6 @@ http://www.derfaulepoet.de/?page_id=1840
 https://www.raetsel-fuer-kinder.de/   
 
 
-Link zur benutzten Datenbank: https://bitbucket.org/xerial/sqlite-jdbc/downloads/sqlite-jdbc-3.18.0.jar    
+**Link to the used database**: https://bitbucket.org/xerial/sqlite-jdbc/downloads/sqlite-jdbc-3.18.0.jar    
 
   
